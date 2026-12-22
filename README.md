@@ -62,3 +62,7 @@ request needs the private key contained in the link it prints. Don't share that 
   or `/usr/lib/openfoam/openfoam2412/etc/bashrc`.
 - *No tutorials listed* — some distributions package them separately (e.g. `openfoam-examples` on Ubuntu).
 - *The browser did not open* — copy the link printed in the terminal into your browser.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
